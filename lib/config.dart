@@ -2,7 +2,7 @@
 class AppConfig {
   static const appName = 'Rally Point';
   static const companyName = 'V-tech Software LLC';
-  static const copyright = '© 2026 V-tech Software LLC. All rights reserved.';
+  static const copyright = '© 2026 V-tech Software LLC. Licensed under the MIT License.';
   static const version = '0.1.0';
 
   // ---- Veterans Crisis Line (verify against veteranscrisisline.net each release) ----
